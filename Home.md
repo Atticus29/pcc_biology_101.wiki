@@ -1,6 +1,8 @@
 # Essential Course Documents
 [Syllabus and Schedule](https://github.com/Atticus29/pcc_biology_101)
 
+[Join Slack](https://join.slack.com/t/pccbiology101/shared_invite/enQtMjkyNTk4MDgyNjExLTM3NGE5NjkzMTBiNWQxMjVjMzViYThlMjQ0NTQ1MjdiYjIzMzFkZmFlM2U2YzMxYWFjMjlkNzVmMTg2YWEyMjE), our community forum, and the easiest way to communicate with me (much faster than email)
+
 # Modules
 [Week 1](https://github.com/Atticus29/pcc_biology_101/wiki/Week-1)
 
