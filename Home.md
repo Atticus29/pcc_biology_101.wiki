@@ -1,3 +1,6 @@
+# Essential Course Documents
+[Syllabus and Schedule](https://github.com/Atticus29/pcc_biology_101)
+
 # Lectures
 [Week 1](https://github.com/Atticus29/pcc_biology_101/wiki/Week-1)
 
