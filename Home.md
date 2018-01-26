@@ -10,6 +10,8 @@
 
 [Week 3](https://github.com/Atticus29/pcc_biology_101/wiki/Week-3)
 
+[Exam 1 Study Guide](https://github.com/Atticus29/pcc_biology_101/wiki/Exam-1-Study-Guide)
+
 [Week 4](https://github.com/Atticus29/pcc_biology_101/wiki/Week-4)
 
 [Week 5](https://github.com/Atticus29/pcc_biology_101/wiki/Week-5)
