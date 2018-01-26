@@ -1,0 +1,1 @@
+[Exam 1 Study Guide](https://drive.google.com/open?id=15nSs51w7znx4V3rhKc-JonA0CutFDZkf6d0yoCj7YR4)
