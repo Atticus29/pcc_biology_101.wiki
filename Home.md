@@ -27,3 +27,5 @@
 [Week 9](https://github.com/Atticus29/pcc_biology_101/wiki/Week-9)
 
 [Week 10](https://github.com/Atticus29/pcc_biology_101/wiki/Week-10)
+
+[Final Exam Study Guide](https://github.com/Atticus29/pcc_biology_101/wiki/Final-Exam-Study-Guide)
